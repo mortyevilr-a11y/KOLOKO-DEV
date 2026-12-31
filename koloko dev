@@ -93,10 +93,10 @@ WindUI:SetTheme("SAL Full Black")
 
 -- [[ WINDOW ]]
 local Window = WindUI:CreateWindow({
-    Title = "AUTO SAL",
+    Title = "KOLOKO LOCOO",
     Icon = "menu",
-    Author = "SAL",
-    Folder = "sal.cvv",
+    Author = "made by koloko",
+    Folder = "koloko.configs",
     Size = UDim2.fromOffset(520,460),
     MinSize = Vector2.new(460,400),
     MaxSize = Vector2.new(600,520),
@@ -114,7 +114,7 @@ local Window = WindUI:CreateWindow({
 
 -- [[ VERSION ]]
 Window:Tag({
-    Title = "V0.3",
+    Title = "V0.1",
     Color = Color3.fromRGB(255,105,180),
     Border = true,
     Radius = 6
